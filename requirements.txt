@@ -2,5 +2,5 @@ torch
 torchvision
 opencv-python
 numpy
-uniface==3.1.1
+uniface>=4.1.0
 onnxruntime

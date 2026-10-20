@@ -6,7 +6,7 @@
 Minimal inference utilities for silent face anti-spoofing using **MiniFASNetV1SE** and **MiniFASNetV2** models.
 
 > [!TIP]  
-> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)** — an all-in-one face analysis toolkit.  
+> The models and functionality in this repository are **integrated into [UniFace](https://github.com/yakhyo/uniface)**, a unified face analysis library for Python.  
 > [![PyPI Version](https://img.shields.io/pypi/v/uniface.svg)](https://pypi.org/project/uniface/) [![GitHub Stars](https://img.shields.io/github/stars/yakhyo/uniface)](https://github.com/yakhyo/uniface/stargazers) [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 
@@ -25,7 +25,7 @@ pip install -r requirements.txt
 ### Image Inference
 
 ```bash
-python main.py --source assets/image.jpg --weight weights/MiniFASNetV2.pth --output result.jpg --view
+python main.py --source assets/image_T1.jpg --weight weights/MiniFASNetV2.pth --output result.jpg --view
 ```
 
 ### Webcam Inference
